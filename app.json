@@ -1,0 +1,7 @@
+{
+  "name": "even-g2-plugins",
+  "id": "com.protelynx.even-g2-plugins",
+  "version": "0.1.0",
+  "description": "G2 smart glasses plugins — Telegram, agent notifications, voice commands",
+  "author": "Protelynx"
+}
